@@ -1,1 +1,0 @@
-# Yker-Mendoza-Producci-n-Semanal
